@@ -13,7 +13,7 @@ public class App {
         b = 20;
         System.out.println("nilai abu = " + b );
 
-        // opartaion artimatika 
+        // opartaion artimatika cl
         int variabelA = 12;
         int variabelB = 5;
 
